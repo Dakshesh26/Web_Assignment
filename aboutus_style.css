@@ -1,0 +1,300 @@
+* {
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    padding: 0;
+    margin: 0;
+    flex-direction: column;
+    width: 100vw;
+    overflow-x: hidden;
+    background-image: url(./images/Ivory-White.jpg);
+    font-family: 'Courier New', Courier, monospace;
+}
+
+/*for navigation*/
+nav{
+    display: flex;
+    background-color: black;
+    color: white;
+    padding-top:10px;
+    padding-bottom:10px;
+    z-index: 100;
+    width: 100vw;
+    height: 6vw;
+    position: fixed;
+    padding-right: 2.5vw;
+    min-height: 50px;
+    overflow-x: auto;
+    white-space: nowrap; 
+    top: 0;
+    min-height: 70px;
+}
+
+.searchicon{
+    display: flex;
+    margin-left: auto;
+    align-items: center;
+}
+
+.searchicon img{
+    width: 2.5vw;
+    min-width: 20px;
+    margin-right: 20px;
+}
+
+nav ul{ 
+    list-style-type:none;
+    align-self: center;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: clamp(13px, 1.3vw, 100px);
+}
+
+ nav li{
+    display: inline;
+}
+
+ nav a{text-decoration: none; 
+    padding-right: 15px;
+    color: white;
+    transition: color 0.3s ease;
+}
+
+nav a:hover{
+    color: rgb(136, 120, 80);
+}
+
+.fdiv{
+    display: flex;
+    flex-direction: column;
+    width: 100vw;
+    height: auto;
+    align-items: center;
+    background-color: whitesmoke;
+}
+
+.aboutus_intro{
+    font-family: 'Courier New', Courier, monospace;
+    font-size: clamp(15px,2vw,100px);
+    font-weight: lighter;
+}
+
+.sdiv{
+    display: flex;
+    flex-direction: row;
+    width: 100vw;
+    height: auto;
+    justify-content: center;
+    border: 0;
+    flex-wrap: wrap
+}
+
+.sdiv_text{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: 'Courier New', Courier, monospace; 
+    font-size: clamp(15px,2vw,100px);
+    text-align: center;
+    padding: 2vw;
+    height: auto;
+    justify-content: center;
+    min-width: 350px;
+    width: 50vw;
+    min-height: 250px;
+    padding: 2vw;
+    background-color: whitesmoke;
+    
+}
+
+/*for the more products section*/
+
+.moredrink_container{
+    padding-top: 2vw;
+    display: flex;
+    width: 100vw;
+    height: auto;
+    flex-direction: column;
+    background-color: whitesmoke;
+    align-items: center;
+    padding-bottom: 5vw ;
+
+}
+
+.image-container {
+    position: relative;
+    width: 100%;
+    height: auto;
+    overflow: hidden;
+}
+
+.picrow1{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.picborder{
+    background-color: whitesmoke;
+    border: 1px solid black;
+    width: 350px;
+    height: auto;
+    padding: 13px;
+    border-radius: 5px;
+    margin: 20px;
+    transition: box-shadow 0.3s ease;
+    
+}
+
+.picborder h2, .picborder p {
+    margin: 0;
+    padding: 0;
+}
+
+.picborder img {
+    transition: transform 0.3s ease;
+}
+
+.picborder:hover {
+    box-shadow: 0 0 20px rgba(43, 42, 41, 0.7);
+}
+
+/* code for image hover*/
+.image-container {
+    position: relative; 
+    width: 100%;
+    height: auto;
+    overflow: hidden;
+}
+
+.product img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.product .main-img {
+    position: relative;
+    z-index: 1; 
+    transition: opacity 0.3s ease-in-out;
+}
+
+.product .hover-img {
+    position: absolute; 
+    top: 0;
+    left: 0;
+    width: 100%;
+    opacity: 0; 
+    transition: opacity 0.3s ease-in-out;
+}
+
+.product:hover .main-img {
+    opacity: 0; 
+}
+
+.product:hover .hover-img {
+    opacity: 1; 
+}
+
+.picborder {
+    transition: box-shadow 0.3s ease;
+}
+
+.picborder:hover {
+    box-shadow: 0 0 20px rgba(43, 42, 41, 0.7);
+}
+
+/* for the footer*/
+footer {
+    display: flex;
+    flex-direction: row;
+    background-color: black;
+    justify-content: center;
+    width: 100vw;
+    height: auto;
+    min-height: 20vw;
+    color: whitesmoke;
+    padding: 8vh;
+    border-top: 5vh solid rgb(54, 39, 17);
+    flex-wrap: wrap;
+  }
+  
+  .footer_div1 {
+    width: 30%;
+    min-width: 300px;
+  }
+  
+  form {
+    display: flex;
+    align-items: center;
+    border: none;
+    border-radius: 30px;
+    width: 100%; 
+    background-color: whitesmoke;
+    overflow: hidden;
+  }
+  
+  form input[type="email"] {
+    flex: 1;
+    padding: 20px 20px; 
+    border: none;
+    font-size: 16px; 
+    background-color: whitesmoke;
+    outline: none;
+  }
+  
+  form button {
+    background-color: whitesmoke;
+    color: black;
+    border: none;
+    border-left: 2px solid #ccc;
+    padding: 20px 20px; 
+    cursor: pointer;
+    font-size: 16px; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    outline: none;
+    transition: background-color 0.3s ease;
+  }
+  
+  form button:hover {
+    background-color: rgb(198, 196, 196);
+  }
+  
+  form button span {
+    font-size: 18px;
+    font-weight: bold;
+  }
+
+  .footer_div2{
+    font-size: 20px;
+    width: 30%;
+    text-align: right;
+    color: whitesmoke;
+    font-family: 'Courier New', Courier, monospace;
+    padding: 2vw;
+  }
+
+  a{
+    text-decoration: none;
+    color: whitesmoke;
+  }
+
+  footer a:hover{
+    text-decoration: underline;
+  }
+
+
+  /*for the scroll effec*/
+.scroll-element {
+transform: translateY(100px); 
+opacity: 0; 
+transition: transform 1.0s ease, opacity 1.0s ease;
+}
+
+.scroll-element.visible {
+transform: translateY(0); 
+opacity: 1; 
+}

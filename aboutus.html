@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Luxe cafe about us page</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="aboutus_style.css">
+</head>
+<body>
+
+    <nav>
+        <a style="margin-left: 2vw;" href="homepage.html">
+            <img src="./images/logo.webp" height= 90%; alt="logo picture">
+        </a>
+
+        <ul>
+            <b>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="aboutus.html">About us</a></li>
+            <li><a href="contactus.html">Contact us</a></li>
+            <li><a href="outlets.html">Outlets</a></li>
+            <li><a href="members.html">Members</a></li></b>
+        </ul>
+
+        <div class="searchicon">
+            <a href="#">
+                <img src="images/search_icon.svg" alt="search icon">
+            </a>
+            <a href="user_login.html">
+                <img src="images/user_profile.svg" alt="user_profile">
+            </a>
+        </div>
+    </nav>
+
+    <hr>
+    <div class="sdiv">
+        <div class="sdiv_text scroll-element" style="margin-top: 20px;" >
+            <h3>About us:</h3>
+            Luxe Café was founded by a group of passionate coffee enthusiasts who shared a dream of creating the perfect space for coffee lovers.
+                 What began as a small idea during late-night brainstorming sessions turned into a full-fledged journey to craft an exceptional coffee
+                  experience.
+        </div>
+        <div class="scroll-element">
+            <img src="./images/aboutusbg.jpg" style="width: 50vw; border-left: 2px solid black; min-width: 350px;" alt="image of sustainability">
+        </div>
+    </div>
+
+    <div class="sdiv">
+        <div class="scroll-element">
+            <img src="./images/aboutus_2.jpg" style="width: 50vw; border-right: 2px solid black; min-width: 350px;" alt="image of sustainability">
+        </div>
+        <div class="sdiv_text scroll-element" >
+            <h3>SUSTAINABILITY</h3>
+            At Luxe-Café, sustainability is at the heart of what we do. From eco-friendly packaging to locally sourced ingredients,
+             we strive to protect our planet while delivering the best to our customers. Join us in making a difference, one cup at a time.
+        </div>
+    </div>
+    
+    <div class="sdiv">
+        <div class="sdiv_text scroll-element">
+            <h3>OUR INGREDIENTS</h3>
+            At our cafe, we are committed to using only the finest ingredients. Each item on our menu is made with care, using organic and locally 
+            sourced products to ensure the highest quality in every dish and drink we serve.
+        </div>   
+        <div class="scroll-element">
+            <img src="./images/about-1.jpg" style="width: 50vw; border-left: 2px solid black; min-width: 350px;" alt="image of ingredient">
+        </div>
+    </div><hr>
+
+    
+
+    
+        <div class="moredrink_container">
+
+            <div style="font-family: 'Courier New', Courier, monospace; font-size: clamp(30px,4vw,300px); font-weight: bold; padding: 5vw;">
+                More drinks by us:
+            </div>
+    
+            <div class="picrow1">
+    
+                <div class="picborder scroll-element">
+                    <div class="image-container product">
+                        <img src="./images/imagemenu_10.jpg" width="100%" alt="matcha latte main" class="main-img">
+                        <img src="./images/imagemenu_10hover.jpg" width="100%" alt="matcha latte hover" class="hover-img">
+                        <h2 style="font-family: 'Courier New', Courier, monospace;">MATCHA LATTE</h2>
+                        <p><b>16.99 RM</b></p>
+                    </div>
+                </div>
+    
+                <div class="picborder scroll-element">
+                    <div class="image-container product">
+                        <img src="./images/imagemenu_11.jpg" width="100%" alt="dirty chai latte main" class="main-img">
+                        <img src="./images/imagemenu_11hover.jpg" width="100%" alt="dirty chai latte hover" class="hover-img">
+                        <h2 style="font-family: 'Courier New', Courier, monospace;"> DIRTY CHAI LATTE</h2>
+                        <p><b>11.99 RM</b></p>
+                    </div>
+                </div>
+    
+                <div class="picborder scroll-element">
+                    <div class="image-container product">
+                        <img src="./images/imagemenu_12.jpg" width="100%" alt="turkish coffee main" class="main-img">
+                        <img src="./images/imagemenu_12hover.jpg" width="100%" alt="turkish coffee hover" class="hover-img">
+                        <h2 style="font-family: 'Courier New', Courier, monospace;">TURKISH COFFEE </h2>
+                        <p><b>13.99 RM</b></p>
+                    </div>
+                </div>
+    
+            </div>
+     
+        </div><hr>
+    
+
+
+
+    <footer>
+        <div class="footer_div1">
+            <div style="color: whitesmoke;  font-family: 'Courier New', Courier, monospace; font-size: 40px; ">
+                STAY UPDATED
+            </div><br>
+            <div style="font-family: 'Courier New', Courier, monospace; color: whitesmoke; font-size: 15px;">
+                Don’t miss out on any exclusive promos. Keep in touch through our newsletter.
+            </div><br>
+
+            <form>
+                <input type="email" placeholder="Your Email Address">
+                <button type="submit"><span style="text-align: center;">→</span></button>
+            </form>
+        </div>
+
+        <div class="footer_div2">
+            <h3>SHOP</h3>
+            <a href="menu.html">Menu</a><br><br>
+            <a href="outlets.html">Outlets</a>
+        </div>
+    </footer>
+
+ <script>
+    document.addEventListener("DOMContentLoaded", () => {
+        const elements = document.querySelectorAll('.scroll-element');
+
+        const observer = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, {
+            root: null,
+            rootMargin: '0px',
+            threshold: 0.5
+        });
+
+        elements.forEach(element => {
+            observer.observe(element);
+        });
+    })
+    document.addEventListener("DOMContentLoaded", function () {
+        const footerForm = document.querySelector("footer form");
+
+
+        footerForm.addEventListener("submit", function (event) {
+            alert("Subscribed successfully!");
+        });
+    });
+ </script>
+
+    
+</body>
+</html>

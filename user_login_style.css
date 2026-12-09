@@ -1,0 +1,282 @@
+* {
+  box-sizing: border-box;
+}
+body{
+    display: flex;
+    padding: 0;
+    margin: 0;
+    flex-direction: column;
+    width: 100vw;
+    overflow-x: hidden;
+    background-image: url(./images/Ivory-White.jpg);
+    font-family: 'Courier New', Courier, monospace;
+    
+}
+
+/*for navigation*/
+nav{
+  display: flex;
+  background-color: black;
+  color: white;
+  padding-top:10px;
+  padding-bottom:10px;
+  z-index: 100;
+  width: 100vw;
+  height: 6vw;
+  position: fixed;
+  padding-right: 2.5vw;
+  min-height: 50px;
+  overflow-x: auto; 
+  white-space: nowrap; 
+  top: 0;
+  min-height: 70px;
+}
+
+.searchicon{
+  display: flex;
+  margin-left: auto;
+  align-items: center;
+}
+
+.searchicon img{
+  width: 2.5vw;
+  min-width: 20px;
+  margin-right: 20px;
+}
+
+nav ul{ 
+  list-style-type:none;
+  align-self: center;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: clamp(13px, 1.3vw, 100px);
+}
+
+nav li{
+  display: inline;
+}
+
+nav a{text-decoration: none; 
+  padding-right: 15px;
+  color: white;
+  transition: color 0.3s ease;
+}
+
+nav a:hover{
+  color: rgb(136, 120, 80);
+}
+
+.fdiv{
+    display: flex;
+    width: 100vw;
+    height: 100vh;
+    justify-content: center;
+    margin-bottom: 20vh;
+
+}
+
+footer {
+  display: flex;
+  flex-direction: row;
+  background-color: black;
+  justify-content: center;
+  width: 100vw;
+  height: auto;
+  min-height: 20vw;
+  color: whitesmoke;
+  padding: 8vh;
+  border-top: 5vh solid rgb(54, 39, 17);
+  flex-wrap: wrap;
+}
+
+.footer_div1 {
+  width: 30%;
+  min-width: 300px;
+}
+
+footer form {
+  display: flex;
+  align-items: center;
+  border: none;
+  border-radius: 30px;
+  width: 100%; 
+  background-color: whitesmoke;
+  overflow: hidden;
+}
+
+footer form input[type="email"] {
+  flex: 1;
+  padding: 20px 20px; 
+  border: none;
+  font-size: 16px; 
+  background-color: whitesmoke;
+  outline: none;
+}
+
+footer form button {
+  background-color: whitesmoke;
+  color: black;
+  border: none;
+  border-left: 2px solid #ccc;
+  padding: 20px 20px; 
+  cursor: pointer;
+  font-size: 16px; 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  outline: none;
+  transition: background-color 0.3s ease;
+}
+
+footer form button:hover {
+  background-color: rgb(198, 196, 196);
+}
+
+footer form button span {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.footer_div2{
+  font-size: 20px;
+  width: 30%;
+  text-align: right;
+  color: whitesmoke;
+  font-family: 'Courier New', Courier, monospace;
+  padding: 2vw;
+}
+
+a{
+  text-decoration: none;
+  color: whitesmoke;
+}
+
+footer a:hover{
+  text-decoration: underline;
+}
+
+  /*scroll effect*/
+  .scroll-element {
+      transform: translateY(100px); 
+      opacity: 0; 
+      transition: transform 1.0s ease, opacity 1.0s ease;
+  }
+  
+  .scroll-element.visible {
+      transform: translateY(0); 
+      opacity: 1; 
+  }
+
+.form-wrapper {
+  width: 100%;
+  max-width: 400px;
+  padding: 20px;
+  height: 50vh;
+  margin-top: 10vw;
+}
+
+.form-card {
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+  padding: 30px;
+  text-align: center;
+  animation: fadeIn 1s ease-in-out;
+}
+
+h1 {
+  font-size: 28px;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.form-description {
+  font-size: 16px;
+  color: #666;
+  margin-bottom: 20px;
+}
+
+h2 {
+  font-size: 20px;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.fdiv input {
+  width: 100%;
+  padding: 12px 15px;
+  margin: 10px 0;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 16px;
+  transition: all 0.3s ease-in-out;
+}
+
+.fdiv input:focus {
+  border-color: #7e2e01;
+  outline: none;
+  box-shadow: 0 0 5px rgba(106, 17, 203, 0.5);
+}
+
+.fdiv button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  background-color: #7e2e01;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+
+.fdiv button:hover {
+  background-color: #773a01;
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+}
+
+.separator {
+  margin: 20px 0;
+  font-size: 14px;
+  color: #666;
+  position: relative;
+}
+
+.separator::before,
+.separator::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  width: 40%;
+  height: 1px;
+  background-color: #ddd;
+}
+
+.separator::before {
+  left: 0;
+}
+
+.separator::after {
+  right: 0;
+}
+
+#message {
+  margin-top: 20px;
+  font-size: 14px;
+  color: green;
+  font-weight: bold;
+}
+
+@keyframes fadeIn {
+  from {
+      opacity: 0;
+      transform: translateY(-20px);
+  }
+  to {
+      opacity: 1;
+      transform: translateY(0);
+  }
+}
+
+

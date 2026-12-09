@@ -1,0 +1,512 @@
+* {
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    padding: 0;
+    margin: 0;
+    flex-direction: column;
+    width: 100vw;
+}
+
+
+/*for navigation*/
+nav{
+    display: flex;
+    background-color: black;
+    color: white;
+    padding-top:10px;
+    padding-bottom:10px;
+    z-index: 100;
+    width: 100vw;
+    height: 6vw;
+    position: fixed;
+    background-color: rgba(0, 0, 0, 0);
+    transition: background-color 0.3s ease;
+    padding-right: 2.5vw;
+    min-height: 50px;
+    overflow-x: auto; 
+    white-space: nowrap; 
+    top: 0;
+    min-height: 70px;
+}
+
+.searchicon{
+    display: flex;
+    margin-left: auto;
+    align-items: center;
+}
+
+.searchicon img{
+    width: 2.5vw;
+    min-width: 20px;
+    margin-right: 20px;
+}
+
+nav ul{ 
+    list-style-type:none;
+    align-self: center;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: clamp(13px, 1.3vw, 100px);
+}
+
+ nav li{
+    display: inline;
+}
+
+ nav a{text-decoration: none; 
+    padding-right: 15px;
+    color: white;
+    transition: color 0.3s ease;
+}
+
+nav a:hover{
+    color: rgb(136, 120, 80);
+}
+
+nav:hover {
+    background-color: black;
+}
+
+
+/*for the video display*/
+.overlay {
+    position: absolute;
+    top: 60%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: whitesmoke ;
+    font-family: 'poppins', sans-serif;
+}
+
+.slide-overlay {
+    position: absolute;
+    top: 70%;
+    left: 3%;
+    color: whitesmoke ;
+    font-family:'Courier New', Courier, monospace;
+    font-size: 3vw;
+}
+
+.video_encap{
+    display: flex;
+    width: 100vw;
+    height: auto;
+    flex-direction: column;
+    
+}
+
+.video{
+    width: 100vw;
+    position: relative;
+    overflow: hidden;
+    height: auto;
+    border-bottom: 1.5vw solid black;
+    border-top: 1.5vw solid black;
+    
+}
+
+.second{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Courier New', Courier, monospace;
+    width: 100vw; 
+    height: auto; 
+    background-color: whitesmoke;
+    padding-top :10vw ;
+    padding-bottom: 10vw;
+}
+
+
+nav.scrolled {
+    background-color: black !important; 
+    color: white;
+}
+
+/*for the slideshow*/
+.slideshow-container {
+    position: relative;
+    width: 90vw;
+    margin: auto;
+    overflow: hidden;
+    justify-content: center;
+}
+
+/* Individual slides */
+.slide {
+    display: none; 
+}
+
+
+.fade {
+    animation: fade 1.5s;
+}
+
+@keyframes fade {
+    from {opacity: 0.4}
+    to {opacity: 1}
+}
+
+
+.prev, .next {
+    cursor: pointer;
+    position: absolute;
+    top: 50%;
+    width: auto;
+    padding: 16px;
+    margin-top: -22px;
+    color: white;
+    font-weight: bold;
+    font-size: 18px;
+    border-radius: 0 3px 3px 0;
+    user-select: none;
+    transition: 0.3s;
+}
+
+.next {
+    right: 0;
+    border-radius: 3px 0 0 3px;
+}
+
+.prev:hover, .next:hover {
+    background-color: rgba(0,0,0,0.8);
+}
+
+
+.dot {
+    cursor: pointer;
+    height: 15px;
+    width: 15px;
+    margin: 0 2px;
+    background-color: #bbb;
+    border-radius: 50%;
+    display: inline-block;
+    transition: background-color 0.6s ease;
+}
+
+.dot.active {
+    background-color: #717171;
+}
+
+#button, #button-big, #button-join {
+    margin-top: 10px;
+    padding: 15px 30px;
+    background-color: whitesmoke;
+    color: black;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 1.5vw;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+}
+
+#button:hover, #button-big:hover, #button-join:hover {
+    background-color: rgb(203, 203, 203);
+}
+
+/*picture preview section*/
+
+.popular_container{
+    padding-top: 2vw;
+    display: flex;
+    width: 100vw;
+    height: auto;
+    flex-direction: column;
+    background-color: whitesmoke;
+    align-items: center;
+    padding-bottom: 5vw ;
+
+}
+
+.image-container {
+    position: relative;
+    width: 100%;
+    height: auto;
+    overflow: hidden;
+}
+
+.picrow1{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.picborder{
+    background-color: whitesmoke;
+    border: 1px solid black;
+    width: 350px;
+    height: auto;
+    padding: 13px;
+    border-radius: 5px;
+    margin: 20px;
+    transition: box-shadow 0.3s ease;
+    
+}
+
+.picborder h2, .picborder p {
+    margin: 0;
+    padding: 0;
+}
+
+.picborder img {
+    transition: transform 0.3s ease;
+}
+
+.picborder:hover {
+    box-shadow: 0 0 20px rgba(43, 42, 41, 0.7);
+}
+
+
+/* image hover*/
+.image-container {
+    position: relative; 
+    width: 100%;
+    height: auto;
+    overflow: hidden;
+}
+
+.product img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+
+.product .main-img {
+    position: relative;
+    z-index: 1; 
+    transition: opacity 0.3s ease-in-out;
+}
+
+.product .hover-img {
+    position: absolute; 
+    top: 0;
+    left: 0;
+    width: 100%;
+    opacity: 0; 
+    transition: opacity 0.3s ease-in-out;
+}
+
+
+.product:hover .main-img {
+    opacity: 0; 
+}
+
+.product:hover .hover-img {
+    opacity: 1; 
+}
+
+.picborder {
+    transition: box-shadow 0.3s ease;
+}
+
+.picborder:hover {
+    box-shadow: 0 0 20px rgba(43, 42, 41, 0.7);
+}
+
+nav.scrolled {
+    background-color: black !important; 
+    color: white;
+}
+
+/*promo*/
+.box_div{
+    display: flex;
+    flex-direction: row;
+    width: 100vw;
+    justify-content: center;
+    flex-wrap: wrap;
+    
+}
+
+.promo_div1{
+    width: 55%;
+    height: auto;
+    padding: 8vw;
+    background-color: rgba(43, 25, 0, 0.818);
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: clamp(18px,2vw, 100px);
+    color: whitesmoke;
+    border-radius: 15px;
+    min-width: 350px;
+    margin: 2vw;
+
+}
+
+.promo_div2{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 25%;
+    padding-top: 3vw;
+    margin-left: 3vw;
+    background-color: rgba(230, 228, 228, 0.894);
+    color: black;
+    border-radius: 15px;
+    border: 2px solid grey;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+    text-align: center;
+    font-size: clamp(18px,1.5vw, 100px);
+    min-width: 350px;
+    margin: 3vw;
+}
+
+.promo_div1:hover, .promo_div2:hover, .review_box:hover {
+    box-shadow: 0 0 20px rgba(43, 42, 41, 0.7);
+}
+
+.promo_div1, .promo_div2, .review_box {
+    transition: box-shadow 0.3s ease;
+}
+
+.promo_div1:hover{
+    background-color: rgba(31, 18, 0, 0.818);;
+
+}
+
+/*for reviews*/
+
+.review_div{
+    display: flex;
+    flex-direction: column;
+    width: 100vw;
+    align-items: center;
+    background-color: whitesmoke;
+    padding: 5vw;
+}
+
+.review2_div{
+    display: flex;
+    flex-direction: row;
+    width: 100vw;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.review_box{
+    background-color: white;
+    border: 2px solid black;
+    border-radius: 10px;
+    font-family: 'Courier New', Courier, monospace;
+    width: 20%;
+    min-width: 350px;
+    height: auto;
+    margin: 2vw;
+    padding: 2vw;
+    font-size: clamp(13px, 1.3vw, 200px);
+}
+
+
+/* for the footer*/
+footer {
+    display: flex;
+    flex-direction: row;
+    background-color: black;
+    justify-content: center;
+    width: 100vw;
+    height: auto;
+    min-height: 20vw;
+    color: whitesmoke;
+    padding: 8vh;
+    border-top: 5vh solid rgb(54, 39, 17);
+    flex-wrap: wrap;
+  }
+  
+  .footer_div1 {
+    width: 30%;
+    min-width: 300px;
+  }
+  
+  form {
+    display: flex;
+    align-items: center;
+    border: none;
+    border-radius: 30px;
+    width: 100%; 
+    background-color: whitesmoke;
+    overflow: hidden;
+  }
+  
+  form input[type="email"] {
+    flex: 1;
+    padding: 20px 20px; 
+    border: none;
+    font-size: 16px; 
+    background-color: whitesmoke;
+    outline: none;
+  }
+  
+  form button {
+    background-color: whitesmoke;
+    color: black;
+    border: none;
+    border-left: 2px solid #ccc;
+    padding: 20px 20px; 
+    cursor: pointer;
+    font-size: 16px; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    outline: none;
+    transition: background-color 0.3s ease;
+  }
+  
+  form button:hover {
+    background-color: rgb(198, 196, 196);
+  }
+  
+  form button span {
+    font-size: 18px;
+    font-weight: bold;
+  }
+
+  .footer_div2{
+    font-size: 20px;
+    width: 30%;
+    text-align: right;
+    color: whitesmoke;
+    font-family: 'Courier New', Courier, monospace;
+    padding: 2vw;
+  }
+
+  a{
+    text-decoration: none;
+    color: whitesmoke;
+  }
+
+  footer a:hover{
+    text-decoration: underline;
+  }
+
+  /*scroll effect*/
+  .scroll-element {
+    transform: translateY(100px); 
+    opacity: 0; 
+    transition: transform 1s ease, opacity 1s ease;
+}
+
+.scroll-element.visible {
+    transform: translateY(0);
+    opacity: 1; 
+}
+
+/*debugging*/
+
+.display-element {
+    opacity: 0; 
+    transform: translateY(50px); 
+    transition: opacity 1s ease, transform 1s ease;
+}
+
+.display-element.visible {
+    opacity: 1; 
+    transform: translateY(0); 
+}
+
+

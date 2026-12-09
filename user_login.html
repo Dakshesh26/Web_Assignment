@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Luxe cafe user page</title>
+<meta charset="utf-8">
+<link rel="stylesheet" href="user_login_style.css">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+    <nav>
+        <a style="margin-left: 2vw !important;" href="homepage.html">
+            <img src="./images/logo.webp" height="90%" alt="logo picture">
+        </a>
+
+        <ul>
+            <b>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="aboutus.html">About us</a></li>
+            <li><a href="contactus.html">Contact us</a></li>
+            <li><a href="outlets.html">Outlets</a></li>
+            <li><a href="members.html">Members</a></li></b>
+        </ul>
+
+        <div class="searchicon">
+            <a href="#">
+                <img src="images/search_icon.svg" alt="search icon">
+            </a>
+            <a href="user_login.html">
+                <img src="images/user_profile.svg" alt="user_profile">
+            </a>
+        </div>
+    </nav>
+<main>
+    <div class="fdiv">
+        
+        <div class="form-wrapper">
+            <div class="form-card">
+                <h1>Welcome!</h1>
+                <p class="form-description">Sign up or log in to continue</p>
+                <div class="form-section">
+                    <h2>Sign Up</h2>
+                    <input type="text" id="signup-username" placeholder="Username" required>
+                    <input type="password" id="signup-password" placeholder="Password" required>
+                    <button onclick="signUp()">Sign Up</button>
+                </div>
+                <div class="separator">OR</div>
+                <div class="form-section">
+                    <h2>Log In</h2>
+                    <input type="text" id="login-username" placeholder="Username" required>
+                    <input type="password" id="login-password" placeholder="Password" required>
+                    <button onclick="logIn()">Log In</button>
+                </div>
+                <p id="message"></p>
+            </div>
+        </div>
+    </div>
+
+   
+</main>
+
+
+
+    <footer>
+        <div class="footer_div1">
+            <div style="color: whitesmoke;  font-family: 'Courier New', Courier, monospace; font-size: 40px; ">
+                YOUR DAILY BREW OF NEWS
+            </div><br>
+            <div style="font-family: 'Courier New', Courier, monospace; color: whitesmoke; font-size: 15px;">
+                Sign up to stay caffeinated with the latest coffee news, exclusive offers, and brewing tips.
+            </div><br>
+
+            <form>
+                <input type="email" placeholder="Your Email Address">
+                <button type="submit"><span style="text-align: center;">→</span></button>
+            </form>
+        </div>
+
+        <div class="footer_div2">
+            <h3>SHOP</h3>
+            <a href="menu.html">Menu</a><br><br>
+            <a href="outlets.html">Outlets</a>
+        </div>
+        
+    </footer>
+    <script src="user_login.js"></script>
+</body>
+</html>

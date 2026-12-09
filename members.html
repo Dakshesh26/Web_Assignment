@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title> Luxe cafe member page</title>
+<meta charset="utf-8">
+<link rel="stylesheet" href="members_style.css">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+    <nav>
+        <a style="margin-left: 2vw;" href="homepage.html">
+            <img src="./images/logo.webp" height= 90%; alt="logo picture">
+        </a>
+
+        <ul>
+            <b>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="aboutus.html">About us</a></li>
+            <li><a href="contactus.html">Contact us</a></li>
+            <li><a href="outlets.html">Outlets</a></li>
+            <li><a href="members.html">Members</a></li></b>
+        </ul>
+
+        <div class="searchicon">
+            <a href="#">
+                <img src="images/search_icon.svg" alt="search icon">
+            </a>
+            <a href="user_login.html">
+                <img src="images/user_profile.svg" alt="user_profile">
+            </a>
+        </div>
+    </nav>
+
+    <div class="fdiv">
+        <div>
+            <img class= "scroll-element"src="./images/members.jpg" alt="member page top image" style="width: 100vw; border-bottom: 3px solid black; min-height: 200px;">
+        </div>
+
+        <div style="background-color: whitesmoke;">
+              <div class="text_head scroll-element">
+                   Meet our team: 
+              </div>
+
+              <div class="text_body scroll-element">
+                 At Luxe Café, we believe in the power of great coffee and great company. Our coffee shop thrives on passion,
+                 creativity, and teamwork. Here’s a little about the minds behind it all:
+              </div>
+        </div>        
+    </div><hr>
+
+    <div class="scroll-element" style="margin-top: 2vw; margin-bottom: 3vw;">
+        <img style="width: 70vw; border: 2px solid black; min-width: 350px;" src="./images/besties.jpeg" alt="Team member images">
+    </div>
+
+    <div class="member_detail">
+        <div class="member_box scroll-element">
+            <div class="member_name">
+                 <b>Goo Wen Zhan</b>
+            </div>
+            <b style="font-size: clamp(15px,1.5vw,100px);">Collaborations:<br>
+                Developed the Member and Signup/Login tabs, creating a seamless interactive user experience with the website.
+             </b>
+        </div>
+
+        <div class="member_box scroll-element">
+            <div class="member_name">
+                 <b>Rayhaan Motala</b>
+            </div>
+            <b style="font-size: clamp(15px,1.5vw,100px);">Collaborations:<br>
+                Focused on the About Us, Outlets, and Contact Us tabs, bringing the story of Luxe Café and its locations to life.</b>
+        </div>
+
+        <div class="member_box scroll-element">
+            <div class="member_name">
+                 <b>Dakshesh Autar</b>
+            </div>
+            <b style="font-size: clamp(15px,1.5vw,100px);">Collaborations:<br>
+                Designed and developed the homepage and menu tab, ensuring a visually appealing and user-friendly experience.</b>
+        </div>
+
+    </div>
+
+
+    <footer>
+        <div class="footer_div1">
+            <div style="color: whitesmoke;  font-family: 'Courier New', Courier, monospace; font-size: 40px; ">
+                YOUR DAILY BREW OF NEWS
+            </div><br>
+            <div style="font-family: 'Courier New', Courier, monospace; color: whitesmoke; font-size: 15px;">
+                Sign up to stay caffeinated with the latest coffee news, exclusive offers, and brewing tips.
+            </div><br>
+
+            <form>
+                <input type="email" placeholder="Your Email Address">
+                <button type="submit"><span style="text-align: center;">→</span></button>
+            </form>
+        </div>
+
+        <div class="footer_div2">
+            <h3>SHOP</h3>
+            <a href="menu.html">Menu</a><br><br>
+            <a href="outlets.html">Outlets</a>
+        </div>
+        
+    </footer>
+
+<script>
+    document.addEventListener("DOMContentLoaded", () => {
+        const elements = document.querySelectorAll('.scroll-element');
+
+        const observer = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, {
+            root: null,
+            rootMargin: '0px',
+            threshold: 0.5
+        });
+
+        elements.forEach(element => {
+            observer.observe(element);
+        });
+    })
+    document.addEventListener("DOMContentLoaded", function () {
+        const footerForm = document.querySelector("footer form");
+
+
+        footerForm.addEventListener("submit", function (event) {
+            alert("Subscribed successfully!");
+        });
+    });
+</script>
+    
+</body>
+</html>

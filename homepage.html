@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang = "en">
+<head>
+<title>Luxe Cafe homepage</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="homepage_style.css">
+</head>
+<body>
+
+    <nav>
+        <a style="margin-left: 2vw;" href="homepage.html">
+            <img src="./images/logo.webp" height= 90%; alt="logo picture">
+        </a>
+
+        <ul>
+            <b>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="aboutus.html">About us</a></li>
+            <li><a href="contactus.html">Contact us</a></li>
+            <li><a href="outlets.html">Outlets</a></li>
+            <li><a href="members.html">Members</a></li></b>
+        </ul>
+
+        <div class="searchicon">
+            <a href="#">
+                <img src="images/search_icon.svg" alt="search icon">
+            </a>
+            <a href="user_login.html">
+                <img src="images/user_profile.svg" alt="user_profile">
+            </a>
+        </div>
+    </nav>
+
+    <div class="video_encap">
+    <div class="video">
+        <video style= "width:100%; min-height: 170px; object-fit: fill;" autoplay loop muted>
+            <source src="./images/coffeevid.mp4">
+        </video>
+
+        <div class="overlay">
+            <div class="display-element" style="font-size: clamp(40px,8vw, 500px);">Luxe-Cafe</div>
+            <h2  style="font-size: clamp(12px,2vw, 100px);">Elevate your coffee experience</h2>
+        </div>
+    </div>
+    </div>
+    <hr>
+
+    <div class="second scroll-element">
+        <div style="font-size: clamp(40px,8vw,300px);">Our Coffee</div><br>
+        <div style="font-size: clamp(18px,2vw,100px); width: 90vw;">At Luxe-Café, we believe that every cup of coffee tells a story.
+             Our passion for quality brews starts with carefully sourced beans, expertly roasted to bring out the full richness of flavor.
+              Whether you're here for a quick pick-me-up or a moment of relaxation, our cozy atmosphere and attentive staff are here to make your experience unforgettable.
+        </div>
+    </div>
+
+    <hr>
+
+    <div class="slideshow-container scroll-element">
+
+
+        <div class="slide fade">
+            <img src="./images/About us.png" alt="learn about us" style="width: 100%; position: relative;">
+            <div class="slide-overlay">
+                <b>Explore our story.</b><br>
+                <a href="aboutus.html">
+                    <button id="button-big" type="button">Discover</button>
+                </a>
+            </div>
+        </div>
+
+
+        <div class="slide fade">
+            <img src="./images/view products.png" alt="look at products" style="width: 100%;">
+            <div class="slide-overlay">
+                <b>Browse our products.</b><br>
+                <a href="product.html">
+                    <button id="button-big" type="button">Browse</button>
+                </a>
+            </div>
+        </div>
+
+
+        <div class="slide fade">
+            <img src="./images/visit us.png" alt="visit us" style="width:100%">
+            <div class="slide-overlay">
+                <b>Find us here.</b><br>
+                <a href="outlets.html">
+                    <button id="button-big" type="button">Outlets</button>
+                </a>
+            </div>
+        </div>
+        <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+        <a class="next" onclick="plusSlides(1)">&#10095;</a>
+    </div>
+    
+    <div style="text-align:center">
+        <span class="dot" onclick="currentSlide(1)"></span>
+        <span class="dot" onclick="currentSlide(2)"></span>
+        <span class="dot" onclick="currentSlide(3)"></span>
+    </div>
+    <hr>
+
+
+    <div class="popular_container">
+
+        <div style="font-family: 'Courier New', Courier, monospace; font-size: clamp(30px,4vw,300px); font-weight: bold; padding: 5vw;">
+            Our popular picks:
+        </div>
+
+        <div class="picrow1">
+
+            <div class="picborder scroll-element">
+                <div class="image-container product">
+                    <img src="./images/cappucino.webp" width="100%" alt="cappucino main" class="main-img">
+                    <img src="./images/cappucinohover.jpg" width="100%" alt="cappucino hover" class="hover-img">
+                    <h2 style="font-family: 'Courier New', Courier, monospace;">CAPPUCINO</h2>
+                    <p><b>14.99 RM</b></p>
+                </div>
+            </div>
+
+            <div class="picborder scroll-element">
+                <div class="image-container product">
+                    <img src="./images/cafelatte.jpg" width="100%" alt="coffeelatte main" class="main-img">
+                    <img src="./images/cafelatte hover.jpg" width="100%" alt="coffeelatte hover" class="hover-img">
+                    <h2 style="font-family: 'Courier New', Courier, monospace;">COFFEE-LATTE</h2>
+                    <p><b>16.99 RM</b></p>
+                </div>
+            </div>
+
+            <div class="picborder scroll-element">
+                <div class="image-container product">
+                    <img src="./images/mocha.jpg" width="100%" alt="mocha main" class="main-img">
+                    <img src="./images/mocha hover.jpg" width="100%" alt="mocha hover" class="hover-img">
+                    <h2 style="font-family: 'Courier New', Courier, monospace;">MOCHA</h2>
+                    <p><b>13.99 RM</b></p>
+                </div>
+            </div>
+
+        </div>
+ 
+    </div>
+    <hr>
+
+    <div class="box_div">
+
+        <div class="promo_div1 scroll-element">
+            <b style="font-family: 'Courier New', Courier, monospace;">Early bird promo!</b><br>
+            <p>Enjoy an exclusive 20% off from <br> 8 a.m till 10 a.m on ALL COFFEES</p>
+        </div>
+
+        <div class="promo_div2 scroll-element">
+            <div>
+                Join the Luxe family with<br> our loyalty card.
+            </div>
+
+            <div>
+                <img src="./images/loyalty card.png" alt="loyalty card" style="width: 90%;">
+            </div>
+        </div>
+
+    </div> <hr>
+
+
+    <div class="review_div">
+
+        <div style="font-family: 'Courier New', Courier, monospace; font-weight: bold; font-size: clamp(18px,4vw, 50px);">
+            Our Reviews
+        </div>
+
+        <div class="review2_div ">
+            <div class="review_box scroll-element">
+              <b>John.D   ★★★★☆ (4)  24/08/2024</b> 
+              <p>"Absolutely love the coffee here! The aroma, flavor, and attention to detail are unmatched. My go-to spot every morning!"</p>
+            </div>
+        
+            <div class="review_box scroll-element">
+               <b>Emily R.   ★★★★★ (5)  04/10/2024</b> 
+               <p>The ambiance is so cozy, and the staff are incredibly friendly. Their latte is the best I’ve ever had!"</p>
+            </div>
+        
+            <div class="review_box scroll-element">
+               <b>Mike T.   ★★★★★ (5)  17/11/2024</b> 
+               <p>The coffee is always fresh, and the staff make you feel right at home. Perfect place to relax or get work done!"</p>
+            </div>
+        </div>
+        
+    </div> 
+
+    <footer>
+        <div class="footer_div1">
+            <div style="color: whitesmoke;  font-family: 'Courier New', Courier, monospace; font-size: 40px; ">
+                YOUR DAILY BREW OF NEWS
+            </div><br>
+            <div style="font-family: 'Courier New', Courier, monospace; color: whitesmoke; font-size: 15px;">
+                Sign up to stay caffeinated with the latest coffee news, exclusive offers, and brewing tips.
+            </div><br>
+
+            <form>
+                <input type="email" placeholder="Your Email Address">
+                <button type="submit"><span style="text-align: center;">→</span></button>
+            </form>
+        </div>
+
+        <div class="footer_div2">
+            <h3>SHOP</h3>
+            <a href="menu.html">Menu</a><br><br>
+            <a href="outlets.html">Outlets</a>
+        </div>
+        
+    </footer>
+
+
+    <script src="homepage_java.js"></script>
+
+
+
+</body>
+</html>

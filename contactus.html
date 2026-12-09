@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title> Luxe Cafe Contact Us Page</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="contactus_style.css">
+<script>
+    function validateForm() {
+        const name = document.getElementById('name').value.trim();
+        const email = document.getElementById('email').value.trim();
+        const message = document.getElementById('message').value.trim();
+        const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/; 
+
+        if (!name || !email || !message) {
+            alert('Please fill in all fields.');
+            return false;
+        }
+
+        if (!emailRegex.test(email)) {
+            alert('Please enter a valid email address.');
+            return false;
+        }
+
+        alert('Thank you for contacting us! Your message has been submitted.');
+        return true;
+    }
+
+    document.addEventListener("DOMContentLoaded", function () {
+    const footerForm = document.querySelector("footer form");
+
+
+    footerForm.addEventListener("submit", function (event) {
+        alert("Subscribed successfully!"); 
+    });
+});
+</script>
+</head>
+<body>
+
+    <nav>
+        <a style="margin-left: 2vw;" href="homepage.html">
+            <img src="./images/logo.webp" height="90%" alt="logo picture">
+        </a>
+
+        <ul>
+            <b>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="aboutus.html">About us</a></li>
+            <li><a href="contactus.html">Contact us</a></li>
+            <li><a href="outlets.html">Outlets</a></li>
+            <li><a href="members.html">Members</a></li></b>
+        </ul>
+
+        <div class="searchicon">
+            <a href="#">
+                <img src="images/search_icon.svg" alt="search icon">
+            </a>
+            <a href="user_login.html">
+                <img src="images/user_profile.svg" alt="user_profile">
+            </a>
+        </div>
+    </nav>
+
+    <div class="fdiv">
+        <div style="font-size: clamp(40px,5vw,100px); width: 100vw; text-align: center;">
+            Contact us: 
+        </div>
+    </div>
+
+    <div style="display: flex; justify-content: center; align-items: center; flex-direction: column; padding: 2vw;">
+        <form onsubmit="return validateForm()" style="width: 80%; padding: 20px; max-width: 600px; display: flex; flex-direction: column; align-items: center; gap: 20px; background-color: rgb(212, 212, 212); border-radius: 15px;">
+            <h3>At your service, how can we help?</h3>
+                <select id="reason" required>
+                    <option value="" disabled selected>Please select an option</option>
+                    <option value="Complaints">Complaints</option>
+                    <option value="Product Inquiry">Product Inquiry</option>
+                    <option value="Customer Service">Customer Service</option>
+                    <option value="Other">Other(provide more information in the text box found below) </option>
+                </select>
+            <label for="name" style="font-size: 18px; font-family: 'Courier New', Courier, monospace; width: 100%;">Name:</label>
+            <input type="text" id="name" name="name" style="width: 100%; padding: 10px; font-size: 16px;">
+
+            <label for="email" style="font-size: 18px; font-family: 'Courier New', Courier, monospace; width: 100%;">Email:</label>
+            <input type="email" id="email" name="email" style="width: 100%; padding: 10px; font-size: 16px;">
+
+            <label for="phone-num" style="font-size: 18px; font-family: 'Courier New', Courier, monospace; width: 100%;">phone-number:</label>
+            <input type="phone-num" id="phone-num"name="phone-num" style="width: 100%; padding: 10px; font-size: 16px;">
+
+            <label for="outlet" class="outlet-label">Outlet:</label>
+                <select id="outlet" name="outlet" required class="outlet-select">
+                    <option value="" disabled selected>Select an outlet</option>
+                    <option value="Sunway">Sunway University Outlet</option>
+                    <option value="KL">Kuala Lumpur City Center
+                    </option>
+                </select>
+            
+            
+
+            <label for="message" style="font-size: 18px; font-family: 'Courier New', Courier, monospace; width: 100%;">Message:</label>
+            <textarea id="message" name="message" rows="5" style="width: 100%; padding: 10px; font-size: 16px;"></textarea>
+
+            <button type="submit" style="padding: 10px 20px; font-size: 18px; background-color: black; color: white; border: none; cursor: pointer;">Submit</button>
+        </form>
+    </div>
+    <div class="socials">
+        <h2>Follow Us</h2>
+        <div class="social-icons">
+            <a href="https://www.facebook.com" target="_blank" class="social-icon facebook">
+                <img src=".\images\facebookicon.png" alt="Facebook">
+            </a>
+            <a href="https://www.twitter.com" target="_blank" class="social-icon twitter">
+                <img src=".\images\twittericon.png" alt="Twitter">
+            </a>
+            <a href="https://www.instagram.com" target="_blank" class="social-icon instagram">
+                <img src=".\images\instagramicon.webp" alt="Instagram">
+            </a>
+            <a href="https://www.linkedin.com" target="_blank" class="social-icon linkedin">
+                <img src=".\images\linkedin.webp" alt="LinkedIn">
+            </a>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer_div1">
+            <div style="color: whitesmoke;  font-family: 'Courier New', Courier, monospace; font-size: 40px; ">
+                YOUR DAILY BREW OF NEWS
+            </div><br>
+            <div style="font-family: 'Courier New', Courier, monospace; color: whitesmoke; font-size: 15px;">
+                Sign up to stay caffeinated with the latest coffee news, exclusive offers, and brewing tips.
+            </div><br>
+
+            <form>
+                <input type="email" placeholder="Your Email Address">
+                <button type="submit"><span style="text-align: center;">&rarr;</span></button>
+            </form>
+        </div>
+
+        <div class="footer_div2">
+            <h3>SHOP</h3>
+            <a href="menu.html">Menu</a><br><br>
+            <a href="outlets.html">Outlets</a>
+        </div>
+        
+    </footer>
+
+</body>
+</html>

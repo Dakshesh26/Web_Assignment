@@ -1,0 +1,318 @@
+* {
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    padding: 0;
+    margin: 0;
+    flex-direction: column;
+    width: 100vw;
+    overflow-x: hidden;
+    background-color: whitesmoke;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+nav{
+    display: flex;
+    background-color: black;
+    color: white;
+    padding-top:10px;
+    padding-bottom:10px;
+    z-index: 100;
+    width: 100vw;
+    height: 6vw;
+    position: fixed;
+    padding-right: 2.5vw;
+    min-height: 50px;
+    overflow-x: auto; 
+    white-space: nowrap; 
+    top: 0;
+    min-height: 70px;
+}
+
+.searchicon{
+    display: flex;
+    margin-left: auto;
+    align-items: center;
+}
+
+.searchicon img{
+    width: 2.5vw;
+    min-width: 20px;
+    margin-right: 20px;
+}
+
+nav ul{ 
+    list-style-type:none;
+    align-self: center;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: clamp(13px, 1.3vw, 100px);
+}
+
+ nav li{
+    display: inline;
+}
+
+ nav a{text-decoration: none; 
+    padding-right: 15px;
+    color: white;
+    transition: color 0.3s ease;
+}
+
+nav a:hover{
+    color: rgb(136, 120, 80);
+}
+
+.fdiv{
+    display: flex;
+    width: 100vw;
+    justify-content: center;
+    margin-top: 15vh;
+}
+
+/*for footer*/
+footer {
+    display: flex;
+    flex-direction: row;
+    background-color: black;
+    justify-content: center;
+    width: 100vw;
+    height: auto;
+    min-height: 20vw;
+    color: whitesmoke;
+    padding: 8vh;
+    border-top: 5vh solid rgb(54, 39, 17);
+    flex-wrap: wrap;
+  }
+  
+  .footer_div1 {
+    width: 30%;
+    min-width: 300px;
+  }
+  
+  footer form {
+    display: flex;
+    align-items: center;
+    border: none;
+    border-radius: 30px;
+    width: 100%; 
+    background-color: whitesmoke;
+    overflow: hidden;
+  }
+  
+  footer form input[type="email"] {
+    flex: 1;
+    padding: 20px 20px; 
+    border: none;
+    font-size: 16px; 
+    background-color: whitesmoke;
+    outline: none;
+  }
+  
+  footer form button {
+    background-color: whitesmoke;
+    color: black;
+    border: none;
+    border-left: 2px solid #ccc;
+    padding: 20px 20px; 
+    cursor: pointer;
+    font-size: 16px; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    outline: none;
+    transition: background-color 0.3s ease;
+  }
+  
+  footer form button:hover {
+    background-color: rgb(198, 196, 196);
+  }
+  
+  footer form button span {
+    font-size: 18px;
+    font-weight: bold;
+  }
+
+  .footer_div2{
+    font-size: 20px;
+    width: 30%;
+    text-align: right;
+    color: whitesmoke;
+    font-family: 'Courier New', Courier, monospace;
+    padding: 2vw;
+  }
+
+  a{
+    text-decoration: none;
+    color: whitesmoke;
+  }
+
+  footer a:hover{
+    text-decoration: underline;
+  }
+
+  /*for the form*/
+  form input[type="text"],
+  form input[type="email"],
+  form textarea {
+      width: 100%;
+      padding: 10px;
+      font-size: 16px;
+      border: 1px solid #ccc; 
+      border-radius: 5px; 
+      background-color: white; 
+  }
+  
+  form input[type="text"]:focus,
+  form input[type="email"]:focus,
+  form textarea:focus {
+      border-color: #000; 
+      outline: none; 
+      background-color: #f9f9f9; 
+  }
+  /* Social Media Section */
+.socials {
+  text-align: center;
+  margin: 50px 0;
+}
+
+.socials h2 {
+  font-size: 32px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  align-items: center;
+}
+
+.social-icon {
+  display: inline-block;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.social-icon img {
+  width: 50px; 
+  height: 50px;
+  border-radius: 10px;
+  border: 2px solid transparent;
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.social-icon:hover {
+  transform: scale(1.1);
+  box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.2);
+}
+
+.social-icon.facebook img {
+  background-color: #000000;
+  border-color: #000000;
+}
+
+.social-icon.twitter img {
+  background-color: #000000;
+  border-color: #000000;
+}
+
+.social-icon.instagram img {
+  background-color: #000000;
+  border-color: #000000;
+}
+
+.social-icon.linkedin img {
+  background-color: #000000;
+  border-color: #000000;
+}
+
+.social-icon img:hover {
+  transform: scale(1.1);
+  border-color: #fff; 
+}
+/*  for the h3 header */
+form h3 {
+  font-family: 'Arial', sans-serif; 
+  font-size: 1.8em; 
+  color: #000000; 
+  text-align: center; 
+  margin-top: 20px; 
+  margin-bottom: 15px; 
+  letter-spacing: 1px; 
+  text-transform: capitalize; 
+  text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1); 
+  padding: 10px; 
+  border-bottom: 2px solid #d0b68b; 
+}
+
+
+/* dropdown */
+#reason {
+  width: 100%; 
+  padding: 12px; 
+  border: 1px solid #d0b68b; 
+  border-radius: 5px; 
+  background-color: #fff; 
+  font-size: 16px; 
+  color: #4b4b4b; 
+  appearance: none; 
+  background-image: url('data:image/svg+xml;charset=US-ASCII,%3Csvg xmlns="http://www.w3.org/2000/svg" width="10" height="10" viewBox="0 0 20 20"%3E%3Cpath fill="%234b4b4b" d="M6 8l4 4 4-4z"/%3E%3C/svg%3E'); /* Custom dropdown arrow */
+  background-repeat: no-repeat;
+  background-position: right 10px center; 
+  background-size: 12px; 
+  box-sizing: border-box; 
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+#reason:focus {
+  border-color: #6f4f28; 
+  box-shadow: 0 0 5px rgba(111, 79, 40, 0.5); 
+  outline: none; 
+}
+
+#reason option[value=""] {
+  color: #888; 
+}
+
+#reason option {
+  font-size: 16px; 
+  padding: 10px; 
+}
+
+/*for outlet label */
+.outlet-label {
+  font-size: 18px;
+   font-family: 'Courier New', Courier, monospace; width: 100%;
+}
+/*for dropdown */
+.outlet-select {
+  width: 100%; 
+  padding: 10px; 
+  font-size: 16px; 
+  border: 1px solid #000000; 
+  border-radius: 5px; 
+  background-color: #fff; 
+  font-family: 'Arial', sans-serif; 
+  color: #4b4b4b;
+  appearance: none; 
+  background-image: url('data:image/svg+xml;charset=US-ASCII,%3Csvg xmlns="http://www.w3.org/2000/svg" width="10" height="10" viewBox="0 0 20 20"%3E%3Cpath fill="%234b4b4b" d="M6 8l4 4 4-4z"/%3E%3C/svg%3E'); /* Custom dropdown arrow */
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+  background-size: 12px 12px; 
+  box-sizing: border-box; 
+}
+
+
+.outlet-select:focus {
+  border-color: #000000; 
+  box-shadow: 0 0 5px rgba(111, 79, 40, 0.5); 
+  outline: none; 
+}
+
+.outlet-select option {
+  font-size: 16px; 
+  padding: 5px; 
+}
